@@ -1,0 +1,50 @@
+.s360-state-created {
+    color: green;
+}
+.s360-state-reserved {
+    color: lightseagreen;
+}
+.s360-state-canceled {
+    color: darkgrey;
+}
+.s360-state-charged {
+    color: darkgreen;
+}
+.s360-state-refunded {
+    color: goldenrod;
+}
+.s360-state-pending {
+    color: lightskyblue;
+}
+.s360-state-failed {
+    color: darkred;
+}
+
+.modal-content {
+    word-break: break-all;
+}
+
+.s360-help .info-text {
+    margin-top: 20px;
+}
+
+#page-item-current {
+    padding: 0;
+}
+
+#page-select {
+    padding: 10px 11px 10px 22px;
+    border: none;
+    font-weight: bold;
+    color: #0b6aa2;
+}
+
+@media (min-width: 1200px){
+    .modal-xl {
+        max-width: 120rem;
+    }
+}
+
+#s360-order-table {
+    overflow: auto;
+}

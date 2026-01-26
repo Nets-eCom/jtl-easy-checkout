@@ -1,0 +1,383 @@
+msgid "Nets Easy Plugin für JTL-Shop 5"
+msgstr "Nets Easy Plugin für JTL-Shop 5"
+
+msgid "Zahlungen"
+msgstr "Zahlungen"
+
+msgid "Einstellungen"
+msgstr "Einstellungen"
+
+msgid "Plugin aktiv"
+msgstr "Plugin aktiv"
+
+msgid "Plugin aktivieren oder deaktivieren"
+msgstr "Plugin aktivieren oder deaktivieren"
+
+msgid "ja"
+msgstr "ja"
+
+msgid "nein"
+msgstr "nein"
+
+msgid "lskDescription"
+msgstr "Tragen Sie hier den API-Schlüssel für den Live-Betrieb ein. Sie finden die Schlüssel in Ihrem Nets Easy Account unter dem Unterpunkt Integration."
+
+msgid "lckDescription"
+msgstr "Tragen Sie hier den Checkout-Schlüssel für den Live-Betrieb ein. Sie finden die Schlüssel in Ihrem Nets Easy Account unter dem Unterpunkt Integration."
+
+msgid "tskDescription"
+msgstr "Tragen Sie hier den API-Schlüssel für den Test-Betrieb (Sandbox) ein. Sie finden die Schlüssel in Ihrem Nets Easy Account unter dem Unterpunkt Integration."
+
+msgid "tckDescription"
+msgstr "Tragen Sie hier den Checkout-Schlüssel für den Test-Betrieb (Sandbox) ein. Sie finden die Schlüssel in Ihrem Nets Easy Account unter dem Unterpunkt Integration."
+
+msgid "Plugin Modus"
+msgstr "Plugin Modus"
+
+msgid "psCheckout"
+msgstr "Legen Sie die Art der Kaufabwicklung fest."
+
+msgid "psModus"
+msgstr "Plugin Betriebsmodus Live/Sandbox"
+
+msgid "Optionale AGB-URL"
+msgstr "Optionale AGB-URL"
+
+msgid "Alternative URL für die Allgemeinen Geschäftsbedingungen"
+msgstr "Alternative URL für die Allgemeinen Geschäftsbedingungen"
+
+msgid "Optionale Datenschutz-URL"
+msgstr "Optionale Datenschutz-URL"
+
+msgid "Alternative URL für die Datenschutzerklärung und Cookie-Consent"
+msgstr "Alternative URL für die Datenschutzerklärung und Cookie-Consent"
+
+msgid "Zahlungseinzug"
+msgstr "Zahlungseinzug"
+
+msgid "Stellen Sie hier ein, wann die Zahlung eingezogen werden soll."
+msgstr "Stellen Sie hier ein, wann die Zahlung eingezogen werden soll."
+
+msgid "manuell"
+msgstr "manuell"
+
+msgid "sofort"
+msgstr "sofort"
+
+msgid "bei erstem (Teil-)Versand"
+msgstr "bei erstem (Teil-)Versand"
+
+msgid "beim Komplettversand"
+msgstr "beim Komplettversand"
+
+msgid "E-Mail bei Zahlungsfehler"
+msgstr "E-Mail bei Zahlungsfehler"
+
+msgid "Geben Sie eine alternative E-Mail an, an die Benachrichtigungen bei Fehlern im Zahlungsverkehr gesendet werden sollen."
+msgstr "Geben Sie eine alternative E-Mail an, an die Benachrichtigungen bei Fehlern im Zahlungsverkehr gesendet werden sollen."
+
+msgid "Mail Template Sprache"
+msgstr "Mail Template Sprache"
+
+msgid "Deutsch"
+msgstr "Deutsch"
+
+msgid "Englisch"
+msgstr "Englisch"
+
+msgid "an"
+msgstr "an"
+
+msgid "aus"
+msgstr "aus"
+
+msgid "Hilfe"
+msgstr "Hilfe"
+
+msgid "Währung nicht unterstützt"
+msgstr "Währung nicht unterstützt"
+
+msgid "Zahlung abgebrochen"
+msgstr "Zahlung abgebrochen"
+
+msgid "Zahlung nicht abgeschlossen"
+msgstr "Zahlung nicht abgeschlossen"
+
+msgid "Zahlung bereits abbgebrochen"
+msgstr "Zahlung bereits abbgebrochen"
+
+msgid "Charge fehlgeschlagen"
+msgstr "Charge fehlgeschlagen"
+
+msgid "Fehler"
+msgstr "Error"
+
+msgid "Interner"
+msgstr "Internal"
+
+msgid "Fehlgeschlagene Zahlung"
+msgstr "Fehlgeschlagene Zahlung"
+
+msgid "Eine Zahlung konnte nicht abgeschlossen werden, die Ware wurde jedoch versendet."
+msgstr "Eine Zahlung konnte nicht abgeschlossen werden, die Ware wurde jedoch versendet."
+
+msgid "Fehlgeschlagene Rückerstattung"
+msgstr "Fehlgeschlagene Rückerstattung"
+
+msgid "Eine Erstattung konnte nicht durchgeführt werden oder die Transaktion ist unbekannt."
+msgstr "Eine Erstattung konnte nicht durchgeführt werden oder die Transaktion ist unbekannt."
+
+msgid "Unbezahlte Bestellung versendet"
+msgstr "Unbezahlte Bestellung versendet"
+
+msgid "Eine unbezahlte Bestellung wurde versendet."
+msgstr "Eine unbezahlte Bestellung wurde versendet."
+
+msgid "Zahlungsart"
+msgstr "Zahlungsart"
+
+msgid "'Zahlung vor Bestellabschluss' ist nicht aktiviert! Stellen Sie die Option auf 'Ja', um die Zahlungsart verwenden zu können."
+msgstr "'Zahlung vor Bestellabschluss' ist nicht aktiviert! Stellen Sie die Option auf 'Ja', um die Zahlungsart verwenden zu können."
+
+msgid "Nets Easy ist als Zahlungsart konfiguriert."
+msgstr "Nets Easy ist als Zahlungsart konfiguriert."
+
+msgid "Überprüfen Sie die von Ihnen hinterlegten Einstellungen zur Zahlungsart."
+msgstr "Überprüfen Sie die von Ihnen hinterlegten Einstellungen zur Zahlungsart."
+
+msgid "Bitte tragen Sie Ihre API-Keys unter Einstellungen ein."
+msgstr "Bitte tragen Sie Ihre API-Keys unter Einstellungen ein."
+
+msgid "Registrieren Sie sich bei"
+msgstr "Registrieren Sie sich bei"
+
+msgid "Loggen Sie sich in den Account ein und wechseln Sie zum Menüpunkt Company > Integration."
+msgstr "Loggen Sie sich in den Account ein und wechseln Sie zum Menüpunkt Company > Integration."
+
+msgid "Übertragen Sie nun die Secret-Keys für den Sandbox- und Live-Modus in die zugehörigen Konfigurationsfelder im Reiter Einstellungen."
+msgstr "Übertragen Sie nun die Secret-Keys für den Sandbox- und Live-Modus in die zugehörigen Konfigurationsfelder im Reiter Einstellungen."
+
+msgid "Zu den Zahlungsarten"
+msgstr "Zu den Zahlungsarten"
+
+msgid "Versandart"
+msgstr "Versandart"
+
+msgid "Nets Easy ist in Versandarten aktiviert."
+msgstr "Nets Easy ist in Versandarten aktiviert."
+
+msgid "Überprüfen Sie die von Ihnen hinterlegten Einstellungen zur Versandart."
+msgstr "Überprüfen Sie die von Ihnen hinterlegten Einstellungen zur Versandart."
+
+msgid "Länder"
+msgstr "Länder"
+
+msgid "Nets Easy ist für keine Versandart aktiviert. Bitte aktivieren Sie unter Versandarten Nets Easy als Zahlungsart für mindestens eine Versandart."
+msgstr "Nets Easy ist für keine Versandart aktiviert. Bitte aktivieren Sie unter Versandarten Nets Easy als Zahlungsart für mindestens eine Versandart."
+
+msgid "Zu den Versandarten"
+msgstr "Zu den Versandarten"
+
+msgid "Endpunkte"
+msgstr "Endpunkte"
+
+msgid "Der Webhook-Link wurde nicht gefunden, Webhooks können nicht empfangen werden!"
+msgstr "Der Webhook-Link wurde nicht gefunden, Webhooks können nicht empfangen werden!"
+
+msgid "Der Notification-Link wurde nicht gefunden, Notifications können nicht abgerufen werden!"
+msgstr "Der Notification-Link wurde nicht gefunden, Notifications können nicht abgerufen werden!"
+
+msgid "Der Return-Link wurde nicht gefunden, Zahlungen können nicht verarbeitet werden!"
+msgstr "Der Return-Link wurde nicht gefunden, Zahlungen können nicht verarbeitet werden!"
+
+msgid "Eine ausführliche Dokumentation zur Einrichtung und Betrieb des Plugins finden Sie in unserem"
+msgstr "Eine ausführliche Dokumentation zur Einrichtung und Betrieb des Plugins finden Sie in unserem"
+
+msgid "titleRawData"
+msgstr "Rohdaten der Transaktion"
+
+msgid "titleBillingAddress"
+msgstr "Rechnungsadresse"
+
+msgid "titlePaymentInformation"
+msgstr "Zahlungsinformationen"
+
+msgid "txtReciever"
+msgstr "Empfänger"
+
+msgid "txtPaymethod"
+msgstr "Zahlungsart"
+
+msgid "txtMethod"
+msgstr "Methode"
+
+msgid "txtExpirydate"
+msgstr "Ablaufdatum"
+
+msgid "titleShippingAddress"
+msgstr "Versandadresse"
+
+msgid "txtState"
+msgstr "Status"
+
+msgid "txtPaymentId"
+msgstr "Payment-ID"
+
+msgid "titleQuantity"
+msgstr "Menge"
+
+msgid "titleUnit"
+msgstr "Einheit"
+
+msgid "titleSku"
+msgstr "Referenz"
+
+msgid "titleName"
+msgstr "Name"
+
+msgid "titleNet"
+msgstr "Netto"
+
+msgid "titleTotalNet"
+msgstr "Gesamt"
+
+msgid "titleVat"
+msgstr "MwSt"
+
+msgid "titleGrossTotal"
+msgstr "Brutto"
+
+msgid "msgAllPricesIn"
+msgstr "Alle Preisangaben in"
+
+msgid "ChargeId"
+msgstr "Charge-ID"
+
+msgid "RefundId"
+msgstr "Refund-ID"
+
+msgid "btnClose"
+msgstr "Schließen"
+
+msgid "cancelPaymentSuccess"
+msgstr "Die Zahlung wurde erfolgreich storniert."
+
+msgid "chargePaymentSuccess"
+msgstr "Die Zahlung wurde erfolgreich gecharged."
+
+msgid "refundPaymentSuccess"
+msgstr "Die Zahlung wurde erfolgreich erstattet."
+
+msgid "cancelPendingRefundSuccess"
+msgstr "Die Erstattung wurde erfolgreich abgebrochen."
+
+msgid "inputSearchPlaceholder"
+msgstr "Bestell-Nr./Payment-ID etc."
+
+msgid "titlePaymentId"
+msgstr "Payment-ID"
+
+msgid "titleOrderNbr"
+msgstr "Bestell-Nr."
+
+msgid "titleOrderAmount"
+msgstr "Gesamt"
+
+msgid "titleReservedAmount"
+msgstr "Reserviert"
+
+msgid "titleChargedAmount"
+msgstr "Charge"
+
+msgid "titleRefundedAmount"
+msgstr "Erstattet"
+
+msgid "titleState"
+msgstr "letzter Status"
+
+msgid "titleActions"
+msgstr "Aktionen"
+
+msgid "btnReset"
+msgstr "Zurücksetzen"
+
+msgid "titleConfirmation"
+msgstr "Bestätigung"
+
+msgid "msgConfirmCompleteCharge"
+msgstr "Möchten Sie jetzt den Charge ausführen?"
+
+msgid "msgConfirmPartialCharge"
+msgstr "Möchten Sie jetzt den Charge teilweise ausführen?"
+
+msgid "msgConfirmCancelPayment"
+msgstr "Möchten Sie wirklich die Zahlung stornieren?"
+
+msgid "msgConfirmCompleteRefund"
+msgstr "Möchten Sie jetzt wirklich eine komplette Rückzahlung durchführen?"
+
+msgid "msgConfirmPartialRefund"
+msgstr "Möchten Sie wirklich die eine teilweise Rückzahlung durchführen?"
+
+msgid "msgConfirmCancelPendingRefund"
+msgstr "Möchten Sie wirklich die Rückzahlung abbrechen?"
+
+msgid "btnNo"
+msgstr "Nein"
+
+msgid "btnShow"
+msgstr "Anzeigen"
+
+msgid "btnCharge"
+msgstr "Charge"
+
+msgid "btnPartialCharge"
+msgstr "(Teilweise) Chargen"
+
+msgid "btnRefund"
+msgstr "Erstatten"
+
+msgid "btnPartialRefund"
+msgstr "(Teilweise) Erstatten"
+
+msgid "btnCancel"
+msgstr "Stornieren"
+
+msgid "btnCancelPendingRefund"
+msgstr "Erstattung abbrechen"
+
+msgid "msgNoPayments"
+msgstr "Keine Zahlungen gefunden."
+
+msgid "pqSelectorDesc"
+msgstr "Geben sie hier die eindeutige Klasse oder ID auf der Bestell-Zusammenfassung an, an welcher der Embedded Checkout eingebunden werden soll. (NOVA Default: '#panel-submit-order .checkout-button-row')"
+
+msgid "pqMethodDesc"
+msgstr "Geben Sie hier die Methode an, mit welcher der Embedded Checkout eingebunden werden soll."
+
+msgid "pqHideDesc"
+msgstr "Geben Sie hier die Elemente an, welche ausgeblendet werden sollen. (NOVA Default: '#complete-order-button')"
+
+msgid "PHP Query Selector"
+msgstr "PHP Query Selektor"
+
+msgid "PHP Query Method"
+msgstr "PHP Query Methode"
+
+msgid "PHP Query Elemente ausblenden"
+msgstr "PHP Query Elemente ausblenden"
+
+msgid "messageJtlOrderItemsNotFound"
+msgstr "Die Bestellung wurde nicht gefunden, möglicher Weise wurden die Shop Bestellungen zurückgesetzt."
+
+msgid "debugFrontendDescription"
+msgstr "Aktiviert Debug-Log-Meldungen im Shop-Log für das Frontend. Debuglogging im Shop muss ebenfalls aktiviert sein, um die Nachrichten zu sehen."
+
+msgid "debugBackendDescription"
+msgstr "Aktiviert Debug-Log-Meldungen im Shop-Log für das Backend. Debuglogging im Shop muss ebenfalls aktiviert sein, um die Nachrichten zu sehen."
+
+msgid "splittingWarningHeading"
+msgstr "Hinweis zum Nets Easy Online Checkout"
+
+msgid "splittingWarningText"
+msgstr "Ab sofort können Sie alle Nets Easy Zahlarten im JTL-Shop einzeln anzeigen. So präsentieren Sie Ihren Kundinnen und Kunden die Zahlungsmöglichkeiten noch transparenter. Die bisherige Methode ‚Nets Easy Online Checkout‘ ist weiterhin nutzbar, läuft jedoch aus und wird nicht mehr weiterentwickelt."

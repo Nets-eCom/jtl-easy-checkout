@@ -1,0 +1,733 @@
+<jtlshopplugin>
+    <Name>Nets Easy</Name>
+    <Description>Nets Easy Plugin für JTL-Shop 5</Description>
+    <Author>Solution 360 GmbH</Author>
+    <URL>https://www.solution360.de</URL>
+    <CreateDate>2023-08-31</CreateDate>
+    <Version>1.1.7</Version>
+    <XMLVersion>100</XMLVersion>
+    <MinShopVersion>5.0.0</MinShopVersion>
+    <PluginID>s360_netseasy_shop5</PluginID>
+    <Install>
+        <FrontendLink>
+            <Link>
+                <Filename>webhook.php</Filename>
+                <Name><![CDATA[NetsEasy Webhook-Endpoint]]></Name>
+                <FullscreenTemplate>dummy.tpl</FullscreenTemplate>
+                <VisibleAfterLogin>N</VisibleAfterLogin>
+                <PrintButton>N</PrintButton>
+                <NoFollow>Y</NoFollow>
+                <LinkLanguage iso="GER">
+                    <Seo><![CDATA[netseasy-webhook]]></Seo>
+                    <Name><![CDATA[NetsEasy Webhook-Endpoint]]></Name>
+                    <Title><![CDATA[NetsEasy Webhook-Endpoint]]></Title>
+                    <MetaTitle><![CDATA[NetsEasy Webhook-Endpoint]]></MetaTitle>
+                    <MetaKeywords><![CDATA[NetsEasy Webhook-Endpoint]]></MetaKeywords>
+                    <MetaDescription><![CDATA[NetsEasy Webhook-Endpoint]]></MetaDescription>
+                </LinkLanguage>
+                <SSL>0</SSL>
+            </Link>
+            <Link>
+                <Filename>cancel.php</Filename>
+                <Name><![CDATA[NetsEasy Cancel-Endpoint]]></Name>
+                <FullscreenTemplate>dummy.tpl</FullscreenTemplate>
+                <VisibleAfterLogin>N</VisibleAfterLogin>
+                <PrintButton>N</PrintButton>
+                <NoFollow>Y</NoFollow>
+                <LinkLanguage iso="GER">
+                    <Seo><![CDATA[netseasy-cancel]]></Seo>
+                    <Name><![CDATA[NetsEasy Cancel-Endpoint]]></Name>
+                    <Title><![CDATA[NetsEasy Cancel-Endpoint]]></Title>
+                    <MetaTitle><![CDATA[NetsEasy Cancel-Endpoint]]></MetaTitle>
+                    <MetaKeywords><![CDATA[NetsEasy Cancel-Endpoint]]></MetaKeywords>
+                    <MetaDescription><![CDATA[NetsEasy Cancel-Endpoint]]></MetaDescription>
+                </LinkLanguage>
+                <SSL>0</SSL>
+            </Link>
+            <Link>
+                <Filename>return.php</Filename>
+                <Name><![CDATA[NetsEasy Return-Endpoint]]></Name>
+                <Template>return.tpl</Template>
+                <VisibleAfterLogin>N</VisibleAfterLogin>
+                <PrintButton>N</PrintButton>
+                <NoFollow>Y</NoFollow>
+                <LinkLanguage iso="GER">
+                    <Seo><![CDATA[netseasy-return]]></Seo>
+                    <Name><![CDATA[NetsEasy Return-Endpoint]]></Name>
+                    <Title><![CDATA[NetsEasy Return-Endpoint]]></Title>
+                    <MetaTitle><![CDATA[NetsEasy Return-Endpoint]]></MetaTitle>
+                    <MetaKeywords><![CDATA[NetsEasy Return-Endpoint]]></MetaKeywords>
+                    <MetaDescription><![CDATA[NetsEasy Return-Endpoint]]></MetaDescription>
+                </LinkLanguage>
+                <SSL>0</SSL>
+            </Link>
+            <Link>
+                <Filename>notification.php</Filename>
+                <Name><![CDATA[NetsEasy Notification-Endpoint]]></Name>
+                <FullscreenTemplate>dummy.tpl</FullscreenTemplate>
+                <VisibleAfterLogin>N</VisibleAfterLogin>
+                <PrintButton>N</PrintButton>
+                <NoFollow>Y</NoFollow>
+                <LinkLanguage iso="GER">
+                    <Seo><![CDATA[netseasy-notification]]></Seo>
+                    <Name><![CDATA[NetsEasy Notification-Endpoint]]></Name>
+                    <Title><![CDATA[NetsEasy Notification-Endpoint]]></Title>
+                    <MetaTitle><![CDATA[NetsEasy Notification-Endpoint]]></MetaTitle>
+                    <MetaKeywords><![CDATA[NetsEasy Notification-Endpoint]]></MetaKeywords>
+                    <MetaDescription><![CDATA[NetsEasy Notification-Endpoint]]></MetaDescription>
+                </LinkLanguage>
+                <SSL>0</SSL>
+            </Link>
+            <Link>
+                <Filename>embedded.php</Filename>
+                <Name><![CDATA[NetsEasy Embedded-Endpoint]]></Name>
+                <FullscreenTemplate>dummy.tpl</FullscreenTemplate>
+                <VisibleAfterLogin>N</VisibleAfterLogin>
+                <PrintButton>N</PrintButton>
+                <NoFollow>Y</NoFollow>
+                <LinkLanguage iso="GER">
+                    <Seo><![CDATA[netseasy-embedded]]></Seo>
+                    <Name><![CDATA[NetsEasy Embedded-Endpoint]]></Name>
+                    <Title><![CDATA[NetsEasy Embedded-Endpoint]]></Title>
+                    <MetaTitle><![CDATA[NetsEasy Embedded-Endpoint]]></MetaTitle>
+                    <MetaKeywords><![CDATA[NetsEasy Embedded-Endpoint]]></MetaKeywords>
+                    <MetaDescription><![CDATA[NetsEasy Embedded-Endpoint]]></MetaDescription>
+                </LinkLanguage>
+                <SSL>0</SSL>
+            </Link>
+        </FrontendLink>
+
+        <PaymentMethod>
+            <Method>
+                <Name><![CDATA[Nets Easy]]></Name>
+                <PictureURL>images/nets-easy-de.png</PictureURL>
+                <Sort>1</Sort>
+                <SendMail>0</SendMail>
+                <Provider><![CDATA[Solution 360 GmbH]]></Provider>
+                <TSCode>OTHER</TSCode>
+                <PreOrder>1</PreOrder>
+                <Soap>0</Soap>
+                <Curl>1</Curl>
+                <Sockets>0</Sockets>
+                <ClassFile>NetsEasy.php</ClassFile>
+                <ClassName>NetsEasy</ClassName>
+                <TemplateFile>template/dummy.tpl</TemplateFile>
+                <MethodLanguage iso="GER">
+                    <Name><![CDATA[Online Checkout]]></Name>
+                    <ChargeName><![CDATA[Zahlungsgebühr]]></ChargeName>
+                    <InfoText><![CDATA[Schnell und einfach bezahlen: Kreditkarte, Sofortüberweisung oder Kauf auf Rechnung.]]></InfoText>
+                </MethodLanguage>
+                <MethodLanguage iso="ENG">
+                    <Name><![CDATA[Online Checkout]]></Name>
+                    <ChargeName><![CDATA[Payment Fee]]></ChargeName>
+                    <InfoText><![CDATA[Pay easily now or pay later through invoice.]]></InfoText>
+                </MethodLanguage>
+            </Method>
+            <Method>
+                <Name><![CDATA[Nets Easy Kreditkarte]]></Name>
+                <PictureURL>images/card.png</PictureURL>
+                <Sort>2</Sort>
+                <SendMail>0</SendMail>
+                <Provider><![CDATA[Solution 360 GmbH]]></Provider>
+                <TSCode>OTHER</TSCode>
+                <PreOrder>1</PreOrder>
+                <Soap>0</Soap>
+                <Curl>1</Curl>
+                <Sockets>0</Sockets>
+                <ClassFile>NetsEasyCreditCard.php</ClassFile>
+                <ClassName>NetsEasyCreditCard</ClassName>
+                <TemplateFile>template/dummy.tpl</TemplateFile>
+                <MethodLanguage iso="GER">
+                    <Name><![CDATA[Kreditkarte]]></Name>
+                    <ChargeName><![CDATA[Zahlungsgebühr]]></ChargeName>
+                    <InfoText><![CDATA[]]></InfoText>
+                </MethodLanguage>
+                <MethodLanguage iso="ENG">
+                    <Name><![CDATA[Creditcard]]></Name>
+                    <ChargeName><![CDATA[Payment Fee]]></ChargeName>
+                    <InfoText><![CDATA[]]></InfoText>
+                </MethodLanguage>
+            </Method>
+            <Method>
+                <Name><![CDATA[Nets Easy Trustly]]></Name>
+                <PictureURL>images/trustly.png</PictureURL>
+                <Sort>3</Sort>
+                <SendMail>0</SendMail>
+                <Provider><![CDATA[Solution 360 GmbH]]></Provider>
+                <TSCode>OTHER</TSCode>
+                <PreOrder>1</PreOrder>
+                <Soap>0</Soap>
+                <Curl>1</Curl>
+                <Sockets>0</Sockets>
+                <ClassFile>NetsEasyTrustly.php</ClassFile>
+                <ClassName>NetsEasyTrustly</ClassName>
+                <TemplateFile>template/dummy.tpl</TemplateFile>
+                <MethodLanguage iso="GER">
+                    <Name><![CDATA[Trustly]]></Name>
+                    <ChargeName><![CDATA[Zahlungsgebühr]]></ChargeName>
+                    <InfoText><![CDATA[]]></InfoText>
+                </MethodLanguage>
+                <MethodLanguage iso="ENG">
+                    <Name><![CDATA[Trustly]]></Name>
+                    <ChargeName><![CDATA[Payment Fee]]></ChargeName>
+                    <InfoText><![CDATA[]]></InfoText>
+                </MethodLanguage>
+            </Method>
+            <Method>
+                <Name><![CDATA[Nets Easy Sofort]]></Name>
+                <PictureURL>images/klarna.png</PictureURL>
+                <Sort>4</Sort>
+                <SendMail>0</SendMail>
+                <Provider><![CDATA[Solution 360 GmbH]]></Provider>
+                <TSCode>OTHER</TSCode>
+                <PreOrder>1</PreOrder>
+                <Soap>0</Soap>
+                <Curl>1</Curl>
+                <Sockets>0</Sockets>
+                <ClassFile>NetsEasySofort.php</ClassFile>
+                <ClassName>NetsEasySofort</ClassName>
+                <TemplateFile>template/dummy.tpl</TemplateFile>
+                <MethodLanguage iso="GER">
+                    <Name><![CDATA[Sofort]]></Name>
+                    <ChargeName><![CDATA[Zahlungsgebühr]]></ChargeName>
+                    <InfoText><![CDATA[]]></InfoText>
+                </MethodLanguage>
+                <MethodLanguage iso="ENG">
+                    <Name><![CDATA[Sofort]]></Name>
+                    <ChargeName><![CDATA[Payment Fee]]></ChargeName>
+                    <InfoText><![CDATA[]]></InfoText>
+                </MethodLanguage>
+            </Method>
+            <Method>
+                <Name><![CDATA[Nets Easy MobilePay]]></Name>
+                <PictureURL>images/mobile_pay.png</PictureURL>
+                <Sort>5</Sort>
+                <SendMail>0</SendMail>
+                <Provider><![CDATA[Solution 360 GmbH]]></Provider>
+                <TSCode>OTHER</TSCode>
+                <PreOrder>1</PreOrder>
+                <Soap>0</Soap>
+                <Curl>1</Curl>
+                <Sockets>0</Sockets>
+                <ClassFile>NetsEasyMobilePay.php</ClassFile>
+                <ClassName>NetsEasyMobilePay</ClassName>
+                <TemplateFile>template/dummy.tpl</TemplateFile>
+                <MethodLanguage iso="GER">
+                    <Name><![CDATA[MobilePay]]></Name>
+                    <ChargeName><![CDATA[Zahlungsgebühr]]></ChargeName>
+                    <InfoText><![CDATA[]]></InfoText>
+                </MethodLanguage>
+                <MethodLanguage iso="ENG">
+                    <Name><![CDATA[MobilePay]]></Name>
+                    <ChargeName><![CDATA[Payment Fee]]></ChargeName>
+                    <InfoText><![CDATA[]]></InfoText>
+                </MethodLanguage>
+            </Method>
+
+            <Method>
+                <Name><![CDATA[Nets Easy PayPal]]></Name>
+                <PictureURL>images/paypal.png</PictureURL>
+                <Sort>6</Sort>
+                <SendMail>0</SendMail>
+                <Provider><![CDATA[Solution 360 GmbH]]></Provider>
+                <TSCode>OTHER</TSCode>
+                <PreOrder>1</PreOrder>
+                <Soap>0</Soap>
+                <Curl>1</Curl>
+                <Sockets>0</Sockets>
+                <ClassFile>NetsEasyPayPal.php</ClassFile>
+                <ClassName>NetsEasyPayPal</ClassName>
+                <TemplateFile>template/dummy.tpl</TemplateFile>
+                <MethodLanguage iso="GER">
+                    <Name><![CDATA[PayPal]]></Name>
+                    <ChargeName><![CDATA[Zahlungsgebühr]]></ChargeName>
+                    <InfoText><![CDATA[]]></InfoText>
+                </MethodLanguage>
+                <MethodLanguage iso="ENG">
+                    <Name><![CDATA[PayPal]]></Name>
+                    <ChargeName><![CDATA[Payment Fee]]></ChargeName>
+                    <InfoText><![CDATA[]]></InfoText>
+                </MethodLanguage>
+            </Method>
+            <Method>
+                <Name><![CDATA[Nets Easy ApplePay]]></Name>
+                <PictureURL>images/apple_pay.png</PictureURL>
+                <Sort>7</Sort>
+                <SendMail>0</SendMail>
+                <Provider><![CDATA[Solution 360 GmbH]]></Provider>
+                <TSCode>OTHER</TSCode>
+                <PreOrder>1</PreOrder>
+                <Soap>0</Soap>
+                <Curl>1</Curl>
+                <Sockets>0</Sockets>
+                <ClassFile>NetsEasyApplePay.php</ClassFile>
+                <ClassName>NetsEasyApplePay</ClassName>
+                <TemplateFile>template/dummy.tpl</TemplateFile>
+                <MethodLanguage iso="GER">
+                    <Name><![CDATA[ApplePay]]></Name>
+                    <ChargeName><![CDATA[Zahlungsgebühr]]></ChargeName>
+                    <InfoText><![CDATA[]]></InfoText>
+                </MethodLanguage>
+                <MethodLanguage iso="ENG">
+                    <Name><![CDATA[ApplePay]]></Name>
+                    <ChargeName><![CDATA[Payment Fee]]></ChargeName>
+                    <InfoText><![CDATA[]]></InfoText>
+                </MethodLanguage>
+            </Method>
+            <Method>
+                <Name><![CDATA[Nets Easy Ratepay SEPA Lastschrift]]></Name>
+                <PictureURL>images/ratepay.png</PictureURL>
+                <Sort>8</Sort>
+                <SendMail>0</SendMail>
+                <Provider><![CDATA[Solution 360 GmbH]]></Provider>
+                <TSCode>OTHER</TSCode>
+                <PreOrder>1</PreOrder>
+                <Soap>0</Soap>
+                <Curl>1</Curl>
+                <Sockets>0</Sockets>
+                <ClassFile>NetsEasyRatePaySepa.php</ClassFile>
+                <ClassName>NetsEasyRatePaySepa</ClassName>
+                <TemplateFile>template/dummy.tpl</TemplateFile>
+                <MethodLanguage iso="GER">
+                    <Name><![CDATA[Ratepay SEPA Lastschrift]]></Name>
+                    <ChargeName><![CDATA[Zahlungsgebühr]]></ChargeName>
+                    <InfoText><![CDATA[Ratepay SEPA Lastschrift]]></InfoText>
+                </MethodLanguage>
+                <MethodLanguage iso="ENG">
+                    <Name><![CDATA[Ratepay SEPA Installments]]></Name>
+                    <ChargeName><![CDATA[Payment Fee]]></ChargeName>
+                    <InfoText><![CDATA[Ratepay SEPA Installments]]></InfoText>
+                </MethodLanguage>
+            </Method>
+            <Method>
+                <Name><![CDATA[Nets Easy Ratepay Rechnungskauf]]></Name>
+                <PictureURL>images/ratepay.png</PictureURL>
+                <Sort>9</Sort>
+                <SendMail>0</SendMail>
+                <Provider><![CDATA[Solution 360 GmbH]]></Provider>
+                <TSCode>OTHER</TSCode>
+                <PreOrder>1</PreOrder>
+                <Soap>0</Soap>
+                <Curl>1</Curl>
+                <Sockets>0</Sockets>
+                <ClassFile>NetsEasyRatePayInvoice.php</ClassFile>
+                <ClassName>NetsEasyRatePayInvoice</ClassName>
+                <TemplateFile>template/dummy.tpl</TemplateFile>
+                <MethodLanguage iso="GER">
+                    <Name><![CDATA[Ratepay Rechnungskauf]]></Name>
+                    <ChargeName><![CDATA[Zahlungsgebühr]]></ChargeName>
+                    <InfoText><![CDATA[Ratepay Rechnungskauf]]></InfoText>
+                </MethodLanguage>
+                <MethodLanguage iso="ENG">
+                    <Name><![CDATA[Ratepay Invoice]]></Name>
+                    <ChargeName><![CDATA[Payment Fee]]></ChargeName>
+                    <InfoText><![CDATA[Ratepay Invoice]]></InfoText>
+                </MethodLanguage>
+            </Method>
+            <Method>
+                <Name><![CDATA[Nets Easy Riverty Rechnung]]></Name>
+                <PictureURL>images/riverty.png</PictureURL>
+                <Sort>10</Sort>
+                <SendMail>0</SendMail>
+                <Provider><![CDATA[Solution 360 GmbH]]></Provider>
+                <TSCode>OTHER</TSCode>
+                <PreOrder>1</PreOrder>
+                <Soap>0</Soap>
+                <Curl>1</Curl>
+                <Sockets>0</Sockets>
+                <ClassFile>NetsEasyRivertyRechnung.php</ClassFile>
+                <ClassName>NetsEasyRivertyRechnung</ClassName>
+                <TemplateFile>template/dummy.tpl</TemplateFile>
+                <MethodLanguage iso="GER">
+                    <Name><![CDATA[Riverty Rechnung]]></Name>
+                    <ChargeName><![CDATA[Zahlungsgebühr]]></ChargeName>
+                    <InfoText><![CDATA[Riverty Rechnung]]></InfoText>
+                </MethodLanguage>
+                <MethodLanguage iso="ENG">
+                    <Name><![CDATA[Riverty Invoice]]></Name>
+                    <ChargeName><![CDATA[Payment Fee]]></ChargeName>
+                    <InfoText><![CDATA[Riverty Invoice]]></InfoText>
+                </MethodLanguage>
+            </Method>
+            <Method>
+                <Name><![CDATA[Nets Easy Riverty Ratenzahlung]]></Name>
+                <PictureURL>images/riverty.png</PictureURL>
+                <Sort>11</Sort>
+                <SendMail>0</SendMail>
+                <Provider><![CDATA[Solution 360 GmbH]]></Provider>
+                <TSCode>OTHER</TSCode>
+                <PreOrder>1</PreOrder>
+                <Soap>0</Soap>
+                <Curl>1</Curl>
+                <Sockets>0</Sockets>
+                <ClassFile>NetsEasyRivertyRatenzahlung.php</ClassFile>
+                <ClassName>NetsEasyRivertyRatenzahlung</ClassName>
+                <TemplateFile>template/dummy.tpl</TemplateFile>
+                <MethodLanguage iso="GER">
+                    <Name><![CDATA[Riverty Ratenzahlung]]></Name>
+                    <ChargeName><![CDATA[Zahlungsgebühr]]></ChargeName>
+                    <InfoText><![CDATA[Riverty Ratenzahlung]]></InfoText>
+                </MethodLanguage>
+                <MethodLanguage iso="ENG">
+                    <Name><![CDATA[Riverty Installment]]></Name>
+                    <ChargeName><![CDATA[Payment Fee]]></ChargeName>
+                    <InfoText><![CDATA[Riverty Installment]]></InfoText>
+                </MethodLanguage>
+            </Method>
+            <Method>
+                <Name><![CDATA[Nets Easy Klarna]]></Name>
+                <PictureURL>images/klarna.png</PictureURL>
+                <Sort>12</Sort>
+                <SendMail>0</SendMail>
+                <Provider><![CDATA[Solution 360 GmbH]]></Provider>
+                <TSCode>OTHER</TSCode>
+                <PreOrder>1</PreOrder>
+                <Soap>0</Soap>
+                <Curl>1</Curl>
+                <Sockets>0</Sockets>
+                <ClassFile>NetsEasyKlarna.php</ClassFile>
+                <ClassName>NetsEasyKlarna</ClassName>
+                <TemplateFile>template/dummy.tpl</TemplateFile>
+                <MethodLanguage iso="GER">
+                    <Name><![CDATA[Klarna]]></Name>
+                    <ChargeName><![CDATA[Zahlungsgebühr]]></ChargeName>
+                    <InfoText><![CDATA[Klarna]]></InfoText>
+                </MethodLanguage>
+                <MethodLanguage iso="ENG">
+                    <Name><![CDATA[Klarna]]></Name>
+                    <ChargeName><![CDATA[Payment Fee]]></ChargeName>
+                    <InfoText><![CDATA[Klarna]]></InfoText>
+                </MethodLanguage>
+            </Method>
+            <Method>
+                <Name><![CDATA[Nets Easy Googlepay]]></Name>
+                <PictureURL>images/googlepay.png</PictureURL>
+                <Sort>13</Sort>
+                <SendMail>0</SendMail>
+                <Provider><![CDATA[Solution 360 GmbH]]></Provider>
+                <TSCode>OTHER</TSCode>
+                <PreOrder>1</PreOrder>
+                <Soap>0</Soap>
+                <Curl>1</Curl>
+                <Sockets>0</Sockets>
+                <ClassFile>NetsEasyGooglePay.php</ClassFile>
+                <ClassName>NetsEasyGooglePay</ClassName>
+                <TemplateFile>template/dummy.tpl</TemplateFile>
+                <MethodLanguage iso="GER">
+                    <Name><![CDATA[GooglePay]]></Name>
+                    <ChargeName><![CDATA[Zahlungsgebühr]]></ChargeName>
+                    <InfoText><![CDATA[GooglePay]]></InfoText>
+                </MethodLanguage>
+                <MethodLanguage iso="ENG">
+                    <Name><![CDATA[GooglePay]]></Name>
+                    <ChargeName><![CDATA[Payment Fee]]></ChargeName>
+                    <InfoText><![CDATA[GooglePay]]></InfoText>
+                </MethodLanguage>
+            </Method>
+        </PaymentMethod>
+        <Adminmenu>
+            <Customlink sort="0">
+                <Name><![CDATA[Zahlungen]]></Name>
+            </Customlink>
+
+            <Settingslink sort="1">
+                <Name><![CDATA[Einstellungen]]></Name>
+                <Setting type="text" initialValue="" sort="1" conf="N">
+                    <Name><![CDATA[Allgemein]]></Name>
+                    <ValueName>settings</ValueName>
+                </Setting>
+                <Setting type="selectbox" initialValue="1" sort="2" conf="Y">
+                    <Name><![CDATA[Plugin aktiv]]></Name>
+                    <Description><![CDATA[Plugin aktivieren oder deaktivieren]]></Description>
+                    <ValueName>active</ValueName>
+                    <SelectboxOptions>
+                        <Option value="0" sort="1">nein</Option>
+                        <Option value="1" sort="2">ja</Option>
+                    </SelectboxOptions>
+                </Setting>
+                <Setting type="password" initialValue="" sort="3" conf="Y">
+                    <Name><![CDATA[Live Secret Key]]></Name>
+                    <Description>lskDescription</Description>
+                    <ValueName>apikeylive</ValueName>
+                </Setting>
+                <Setting type="password" initialValue="" sort="4" conf="Y">
+                    <Name><![CDATA[Live Checkout Key]]></Name>
+                    <Description>lckDescription</Description>
+                    <ValueName>checkoutkeylive</ValueName>
+                </Setting>
+                <Setting type="password" initialValue="" sort="5" conf="Y">
+                    <Name><![CDATA[Test Secret Key]]></Name>
+                    <Description>tskDescription</Description>
+                    <ValueName>apikeytest</ValueName>
+                </Setting>
+                <Setting type="password" initialValue="" sort="6" conf="Y">
+                    <Name><![CDATA[Test Checkout Key]]></Name>
+                    <Description>tckDescription</Description>
+                    <ValueName>checkoutkeytest</ValueName>
+                </Setting>
+                <Setting type="selectbox" initialValue="sandbox" sort="7" conf="Y">
+                    <Name><![CDATA[Plugin Modus]]></Name>
+                    <Description>psModus</Description>
+                    <ValueName>mode</ValueName>
+                    <SelectboxOptions>
+                        <Option value="sandbox" sort="1">Test</Option>
+                        <Option value="live" sort="2">Live</Option>
+                    </SelectboxOptions>
+                </Setting>
+                <Setting type="selectbox" initialValue="hosted" sort="8" conf="Y">
+                    <Name><![CDATA[Checkout Modus]]></Name>
+                    <Description>psCheckout</Description>
+                    <ValueName>checkout</ValueName>
+                    <SelectboxOptions>
+                        <Option value="HostedPaymentPage" sort="1">Hosted</Option>
+                        <Option value="EmbeddedCheckout" sort="2">Embedded</Option>
+                    </SelectboxOptions>
+                </Setting>
+                <Setting type="text" initialValue="" sort="9" conf="Y">
+                    <Name><![CDATA[Optionale AGB-URL]]></Name>
+                    <Description><![CDATA[Alternative URL für die Allgemeinen Geschäftsbedingungen]]></Description>
+                    <ValueName>generaltermsurl</ValueName>
+                </Setting>
+                <Setting type="text" initialValue="" sort="10" conf="Y">
+                    <Name><![CDATA[Optionale Datenschutz-URL]]></Name>
+                    <Description><![CDATA[Alternative URL für die Datenschutzerklärung und Cookie-Consent]]></Description>
+                    <ValueName>merchanttermsurl</ValueName>
+                </Setting>
+                <Setting type="selectbox" initialValue="1" sort="11" conf="Y">
+                    <Name><![CDATA[Zahlungseinzug]]></Name>
+                    <Description><![CDATA[Stellen Sie hier ein, wann die Zahlung eingezogen werden soll.]]></Description>
+                    <ValueName>chargetype</ValueName>
+                    <SelectboxOptions>
+                        <Option value="0" sort="1">manuell</Option>
+                        <Option value="1" sort="2">sofort</Option>
+                        <Option value="2" sort="3">bei erstem (Teil-)Versand</Option>
+                        <Option value="3" sort="4">beim Komplettversand</Option>
+                    </SelectboxOptions>
+                </Setting>
+                <Setting type="text" initialValue="" sort="12" conf="Y">
+                    <Name><![CDATA[E-Mail bei Zahlungsfehler]]></Name>
+                    <Description><![CDATA[Geben Sie eine E-Mail an, an die Benachrichtigungen bei Fehlern im Zahlungsverkehr gesendet werden sollen.]]></Description>
+                    <ValueName>infomail</ValueName>
+                </Setting>
+                <Setting type="selectbox" initialValue="0" sort="13" conf="Y">
+                    <Name><![CDATA[Mail Template Sprache]]></Name>
+                    <Description></Description>
+                    <ValueName>maillanguage</ValueName>
+                    <OptionsSource>
+                        <File>options/language.php</File>
+                    </OptionsSource>
+
+                </Setting>
+                <Setting type="selectbox" initialValue="0" sort="14" conf="Y">
+                    <Name><![CDATA[Debug Frontend]]></Name>
+                    <Description>debugFrontendDescription</Description>
+                    <ValueName>debugfrontend</ValueName>
+                    <SelectboxOptions>
+                        <Option value="0" sort="1">aus</Option>
+                        <Option value="1" sort="2">an</Option>
+                    </SelectboxOptions>
+                </Setting>
+                <Setting type="selectbox" initialValue="0" sort="15" conf="Y">
+                    <Name><![CDATA[Debug Backend]]></Name>
+                    <Description>debugBackendDescription</Description>
+                    <ValueName>debugbackend</ValueName>
+                    <SelectboxOptions>
+                        <Option value="0" sort="1">aus</Option>
+                        <Option value="1" sort="2">an</Option>
+                    </SelectboxOptions>
+                </Setting>
+                <Setting type="text" initialValue="" sort="16" conf="N">
+                    <Name><![CDATA[Embedded Checkout]]></Name>
+                    <ValueName>embedded_settings</ValueName>
+                </Setting>
+                <Setting type="text" initialValue="#panel-submit-order .checkout-button-row" sort="17" conf="Y">
+                    <Name><![CDATA[PHP Query Selector]]></Name>
+                    <Description>pqSelectorDesc</Description>
+                    <ValueName>pqselector</ValueName>
+                </Setting>
+                <Setting type="selectbox" initialValue="replaceWith" sort="18" conf="Y">
+                    <Name><![CDATA[PHP Query Method]]></Name>
+                    <Description>pqMethodDesc</Description>
+                    <ValueName>pqmethod</ValueName>
+                    <SelectboxOptions>
+                        <Option value="append" sort="1">append</Option>
+                        <Option value="prepend" sort="2">prepend</Option>
+                        <Option value="before" sort="3">before</Option>
+                        <Option value="after" sort="4">after</Option>
+                        <Option value="replaceWith" sort="5">replaceWith</Option>
+                    </SelectboxOptions>
+                </Setting>
+                <Setting type="text" initialValue="#complete-order-button" sort="19" conf="Y">
+                    <Name><![CDATA[PHP Query Elemente ausblenden]]></Name>
+                    <Description>pqHideDesc</Description>
+                    <ValueName>pqhide</ValueName>
+                </Setting>
+            </Settingslink>
+
+            <Customlink sort="2">
+                <Name><![CDATA[Hilfe]]></Name>
+            </Customlink>
+        </Adminmenu>
+
+        <Locales>
+            <Variable>
+                <Name>warning_novalidcurrency</Name>
+                <Description><![CDATA[Währung nicht unterstützt]]></Description>
+                <VariableLocalized iso="GER"><![CDATA[Diese Währung wird nicht unterstützt.]]></VariableLocalized>
+                <VariableLocalized iso="ENG"><![CDATA[This currency is not supported.]]></VariableLocalized>
+            </Variable>
+            <Variable>
+                <Name>frontend_payment_terminated</Name>
+                <Description><![CDATA[Zahlung abgebrochen]]></Description>
+                <VariableLocalized iso="GER"><![CDATA[Die Zahlung wurde abgebrochen]]></VariableLocalized>
+                <VariableLocalized iso="ENG"><![CDATA[The payment was terminated]]></VariableLocalized>
+            </Variable>
+            <Variable>
+                <Name>frontend_payment_not_confirmed_and_canceled</Name>
+                <Description><![CDATA[Zahlung nicht abgeschlossen]]></Description>
+                <VariableLocalized iso="GER"><![CDATA[Die Zahlung konnte nicht bestätigt werden und wurde storniert]]></VariableLocalized>
+                <VariableLocalized iso="ENG"><![CDATA[The payment could not be confirmed and was cancelled]]></VariableLocalized>
+            </Variable>
+            <Variable>
+                <Name>frontend_payment_already_terminated</Name>
+                <Description><![CDATA[Zahlung bereits abbgebrochen]]></Description>
+                <VariableLocalized iso="GER"><![CDATA[Diese Zahlung ist bereits abgebrochen worden]]></VariableLocalized>
+                <VariableLocalized iso="ENG"><![CDATA[The payment was already terminated]]></VariableLocalized>
+            </Variable>
+            <Variable>
+                <Name>frontend_payment_charge_failed</Name>
+                <Description><![CDATA[Charge fehlgeschlagen]]></Description>
+                <VariableLocalized iso="GER"><![CDATA[Die Bestellung konnte angelegt, Ihre Zahlung allerdings nicht abgeschlossen werden. Kontaktieren Sie uns bitte zur weiteren Kl&auml;rung.]]></VariableLocalized>
+                <VariableLocalized iso="ENG"><![CDATA[The order was created, but your payment was not completed. Please contact us for further details.]]></VariableLocalized>
+            </Variable>
+            <Variable>
+                <Name>frontend_apiclient_error</Name>
+                <Description><![CDATA[API Client Fehler]]></Description>
+                <VariableLocalized iso="GER"><![CDATA[Ein allgemeiner Fehler ist aufgetreten]]></VariableLocalized>
+                <VariableLocalized iso="ENG"><![CDATA[A general error has occurred]]></VariableLocalized>
+            </Variable>
+            <Variable>
+                <Name>frontend_payment_apiexception</Name>
+                <Description><![CDATA[API Fehler]]></Description>
+                <VariableLocalized iso="GER"><![CDATA[Ein API Fehler ist aufgetreten]]></VariableLocalized>
+                <VariableLocalized iso="ENG"><![CDATA[An API error has occurred]]></VariableLocalized>
+            </Variable>
+            <Variable>
+                <Name>frontend_payment_internalerror</Name>
+                <Description><![CDATA[Interner Fehler]]></Description>
+                <VariableLocalized iso="GER"><![CDATA[Ein interner Fehler ist aufgetreten]]></VariableLocalized>
+                <VariableLocalized iso="ENG"><![CDATA[An internal error has occurred]]></VariableLocalized>
+            </Variable>
+            <Variable>
+                <Name>frontend_waitingforpayment</Name>
+                <Description><![CDATA[Warten auf Zahlungsbestätigung]]></Description>
+                <VariableLocalized iso="GER"><![CDATA[Warte auf Zahlungsbestätigung]]></VariableLocalized>
+                <VariableLocalized iso="ENG"><![CDATA[Waiting for payment confirmation]]></VariableLocalized>
+            </Variable>
+            <Variable>
+                <Name>frontend_order_failsafe</Name>
+                <Description><![CDATA[Bestätigung für Order in technischen Ausnahmefällen, wo die Bestellung angelegt wurde, aber der Bestellabschluss nicht gezeigt werden kann.]]></Description>
+                <VariableLocalized iso="GER"><![CDATA[Es ist ein technischer Fehler beim Bestellabschluss aufgetreten. Ihre Bestellung wurde jedoch angelegt. Bitte pr&uuml;fen Sie Ihre E-Mails auf die Bestellbest&auml;tigungsmail und/oder kontaktieren Sie uns bitte zur weiteren Kl&auml;rung.]]></VariableLocalized>
+                <VariableLocalized iso="ENG"><![CDATA[A technical error occured while completing your order. Nevertheless, your order was placed successfully. Please check your mail for a confirmation message and/or contact us for further details.]]></VariableLocalized>
+            </Variable>
+        </Locales>
+        <Emailtemplate>
+            <Template>
+                <Name>Nets Easy Plugin - Fehlgeschlagene Zahlung</Name>
+                <Description>Eine Zahlung konnte nicht abgeschlossen werden, die Ware wurde jedoch versendet.</Description>
+                <Type>text/html</Type>
+                <ModulId>charge</ModulId>
+                <Active>Y</Active>
+                <AKZ>0</AKZ>
+                <AGB>0</AGB>
+                <WRB>0</WRB>
+                <TemplateLanguage iso="GER">
+                    <Subject>Nets Easy Plugin - Zahlungsfehler</Subject>
+                    <ContentHtml><![CDATA[Achtung, bitte prüfen Sie umgehend die Zahlungseingänge für Bestellnummer {if isset($oPluginMail, $oPluginMail->templateData, $oPluginMail->templateData->cBestellNr)}{$oPluginMail->templateData->cBestellNr}{/if}!
+Die Zahlung mit Payment-ID {if isset($oPluginMail, $oPluginMail->templateData, $oPluginMail->templateData->paymentId)}{$oPluginMail->templateData->paymentId}{/if} konnte nicht abgeschlossen werden, die Bestellung ist aber in einem (teil-)versendeten Status.]]></ContentHtml>
+                    <ContentText><![CDATA[Achtung, bitte prüfen Sie umgehend die Zahlungseingänge für Bestellnummer {if isset($oPluginMail, $oPluginMail->templateData, $oPluginMail->templateData->cBestellNr)}{$oPluginMail->templateData->cBestellNr}{/if}!
+Die Zahlung mit Payment-ID {if isset($oPluginMail, $oPluginMail->templateData, $oPluginMail->templateData->paymentId)}{$oPluginMail->templateData->paymentId}{/if} konnte nicht abgeschlossen werden, die Bestellung ist aber in einem (teil-)versendeten Status.]]></ContentText>
+                </TemplateLanguage>
+                <TemplateLanguage iso="ENG">
+                    <Subject>Nets Easy Plugin - Charge Error</Subject>
+                    <ContentHtml><![CDATA[Attention, please check the incoming payments for order {if isset($oPluginMail, $oPluginMail->templateData, $oPluginMail->templateData->cBestellNr)}{$oPluginMail->templateData->cBestellNr}{/if} immediately!
+The payment with payment ID {if isset($oPluginMail, $oPluginMail->templateData, $oPluginMail->templateData->paymentId)}{$oPluginMail->templateData->paymentId}{/if} could not be completed but the order is in a (partially) shipped state.]]></ContentHtml>
+                    <ContentText><![CDATA[Attention, please check the incoming payments for order {if isset($oPluginMail, $oPluginMail->templateData, $oPluginMail->templateData->cBestellNr)}{$oPluginMail->templateData->cBestellNr}{/if} immediately!
+The payment with payment ID {if isset($oPluginMail, $oPluginMail->templateData, $oPluginMail->templateData->paymentId)}{$oPluginMail->templateData->paymentId}{/if} could not be completed but the order is in a (partially) shipped state.]]></ContentText>
+                </TemplateLanguage>
+            </Template>
+            <Template>
+                <Name>Nets Easy Plugin - Fehlgeschlagene Rückerstattung</Name>
+                <Description>Eine Erstattung konnte nicht durchgeführt werden oder die Transaktion ist unbekannt.</Description>
+                <Type>text/html</Type>
+                <ModulId>refund</ModulId>
+                <Active>Y</Active>
+                <AKZ>0</AKZ>
+                <AGB>0</AGB>
+                <WRB>0</WRB>
+                <TemplateLanguage iso="GER">
+                    <Subject>Nets Easy Plugin - Erstattungsfehler</Subject>
+                    <ContentHtml><![CDATA[Achtung, bitte prüfen Sie umgehend die Erstattungen für Bestellnummer {if isset($oPluginMail, $oPluginMail->templateData, $oPluginMail->templateData->cBestellNr)}{$oPluginMail->templateData->cBestellNr}{/if}!
+Die Zahlung mit Payment-ID {if isset($oPluginMail, $oPluginMail->templateData, $oPluginMail->templateData->paymentId)}{$oPluginMail->templateData->paymentId}{/if} konnte nicht erstattet werden. Die Refund-ID war {if isset($oPluginMail, $oPluginMail->templateData, $oPluginMail->templateData->refundId)}{$oPluginMail->templateData->refundId}{/if}.]]></ContentHtml>
+                    <ContentText><![CDATA[Achtung, bitte prüfen Sie umgehend die Erstattungen für Bestellnummer {if isset($oPluginMail, $oPluginMail->templateData, $oPluginMail->templateData->cBestellNr)}{$oPluginMail->templateData->cBestellNr}{/if}!
+Die Zahlung mit Payment-ID {if isset($oPluginMail, $oPluginMail->templateData, $oPluginMail->templateData->paymentId)}{$oPluginMail->templateData->paymentId}{/if} konnte nicht erstattet werden. Die Refund-ID war {if isset($oPluginMail, $oPluginMail->templateData, $oPluginMail->templateData->refundId)}{$oPluginMail->templateData->refundId}{/if}.]]></ContentText>
+                </TemplateLanguage>
+                <TemplateLanguage iso="ENG">
+                    <Subject>Nets Easy Plugin - Refund Error</Subject>
+                    <ContentHtml><![CDATA[Attention, please check the refunds for order {if isset($oPluginMail, $oPluginMail->templateData, $oPluginMail->templateData->cBestellNr)}{$oPluginMail->templateData->cBestellNr}{/if}!
+The payment with payment ID {if isset($oPluginMail, $oPluginMail->templateData, $oPluginMail->templateData->paymentId)}{$oPluginMail->templateData->paymentId}{/if} could not be refunden. The refund ID was {if isset($oPluginMail, $oPluginMail->templateData, $oPluginMail->templateData->refundId)}{$oPluginMail->templateData->refundId}{/if}.]]></ContentHtml>
+                    <ContentText><![CDATA[Attention, please check the refunds for order {if isset($oPluginMail, $oPluginMail->templateData, $oPluginMail->templateData->cBestellNr)}{$oPluginMail->templateData->cBestellNr}{/if}!
+The payment with payment ID {if isset($oPluginMail, $oPluginMail->templateData, $oPluginMail->templateData->paymentId)}{$oPluginMail->templateData->paymentId}{/if} could not be refunden. The refund ID was {if isset($oPluginMail, $oPluginMail->templateData, $oPluginMail->templateData->refundId)}{$oPluginMail->templateData->refundId}{/if}.]]></ContentText>
+                </TemplateLanguage>
+            </Template>
+            <Template>
+                <Name>Nets Easy Plugin - Unbezahlte Bestellung versendet</Name>
+                <Description>Eine unbezahlte Bestellung wurde versendet.</Description>
+                <Type>text/html</Type>
+                <ModulId>notcharged</ModulId>
+                <Active>Y</Active>
+                <AKZ>0</AKZ>
+                <AGB>0</AGB>
+                <WRB>0</WRB>
+                <TemplateLanguage iso="GER">
+                    <Subject>Nets Easy Plugin - Unbezahlte Bestellung versendet</Subject>
+                    <ContentHtml><![CDATA[Achtung, Sie haben die Bestellung mit Bestellnummer {if isset($oPluginMail, $oPluginMail->templateData, $oPluginMail->templateData->cBestellNr)}{$oPluginMail->templateData->cBestellNr}{/if} versendet, aber es wurde keine automatische Zahlung eingezogen.
+Bitte ziehen Sie die Zahlung für Payment-ID {if isset($oPluginMail, $oPluginMail->templateData, $oPluginMail->templateData->paymentId)}{$oPluginMail->templateData->paymentId}{/if} manuell über das Plugin-Backend oder NetsEasy ein.]]></ContentHtml>
+                    <ContentText><![CDATA[Achtung, Sie haben die Bestellung mit Bestellnummer {if isset($oPluginMail, $oPluginMail->templateData, $oPluginMail->templateData->cBestellNr)}{$oPluginMail->templateData->cBestellNr}{/if} versendet, aber es wurde keine automatische Zahlung eingezogen.
+Bitte ziehen Sie die Zahlung für Payment-ID {if isset($oPluginMail, $oPluginMail->templateData, $oPluginMail->templateData->paymentId)}{$oPluginMail->templateData->paymentId}{/if} manuell über das Plugin-Backend oder NetsEasy ein.]]></ContentText>
+                </TemplateLanguage>
+                <TemplateLanguage iso="ENG">
+                    <Subject>Nets Easy Plugin - Unpaid order shipped</Subject>
+                    <ContentHtml><![CDATA[Attention, you shipped the order with order number {if isset($oPluginMail, $oPluginMail->templateData, $oPluginMail->templateData->cBestellNr)}{$oPluginMail->templateData->cBestellNr}{/if} but the payment was not charged automatically.
+Please charge the payment ID {if isset($oPluginMail, $oPluginMail->templateData, $oPluginMail->templateData->paymentId)}{$oPluginMail->templateData->paymentId}{/if} manually via the plugin backend or NetsEasy.]]></ContentHtml>
+                    <ContentText><![CDATA[Attention, you shipped the order with order number {if isset($oPluginMail, $oPluginMail->templateData, $oPluginMail->templateData->cBestellNr)}{$oPluginMail->templateData->cBestellNr}{/if} but the payment was not charged automatically.
+Please charge the payment ID {if isset($oPluginMail, $oPluginMail->templateData, $oPluginMail->templateData->paymentId)}{$oPluginMail->templateData->paymentId}{/if} manually via the plugin backend or NetsEasy.]]></ContentText>
+                </TemplateLanguage>
+            </Template>
+            <Template>
+                <Name>Nets Easy Plugin - Zahlung ohne Bestellung</Name>
+                <Description>Eine Zahlung wurde durchgeführt aber keine Bestellung im Shop angelegt.</Description>
+                <Type>text/html</Type>
+                <ModulId>paymentWithoutOrder</ModulId>
+                <Active>Y</Active>
+                <AKZ>0</AKZ>
+                <AGB>0</AGB>
+                <WRB>0</WRB>
+                <TemplateLanguage iso="GER">
+                    <Subject>Nets Easy Plugin - Zahlung ohne Bestellung</Subject>
+                    <ContentHtml><![CDATA[Achtung, NetsEasy hat einen Zahlungseinzug für die Payment-ID {if isset($oPluginMail, $oPluginMail->templateData, $oPluginMail->templateData->paymentId)}{$oPluginMail->templateData->paymentId}{/if} durchgeführt, aber hierzu konnte keine Shop-Bestellung angelegt werden.
+Bitte prüfen Sie zeitnah das Shop-Log und in NetsEasy, ob dem Kunden die Zahlung korrekt zurückerstattet wurde.]]></ContentHtml>
+                    <ContentText><![CDATA[Achtung, NetsEasy hat einen Zahlungseinzug für die Payment-ID {if isset($oPluginMail, $oPluginMail->templateData, $oPluginMail->templateData->paymentId)}{$oPluginMail->templateData->paymentId}{/if} durchgeführt, aber hierzu konnte keine Shop-Bestellung angelegt werden.
+Bitte prüfen Sie zeitnah das Shop-Log und in NetsEasy, ob dem Kunden die Zahlung korrekt zurückerstattet wurde.]]></ContentText>
+                </TemplateLanguage>
+                <TemplateLanguage iso="ENG">
+                    <Subject>Nets Easy Plugin - Payment without order</Subject>
+                    <ContentHtml><![CDATA[Attention, NetsEasy captured a charge on payment ID {if isset($oPluginMail, $oPluginMail->templateData, $oPluginMail->templateData->paymentId)}{$oPluginMail->templateData->paymentId}{/if}, but no order could be created for the payment.
+Please check the shop log and NetsEasy to make sure that the customer was properly refunded.]]></ContentHtml>
+                    <ContentText><![CDATA[Attention, NetsEasy captured a charge on payment ID {if isset($oPluginMail, $oPluginMail->templateData, $oPluginMail->templateData->paymentId)}{$oPluginMail->templateData->paymentId}{/if}, but no order could be created for the payment.
+Please check the shop log and NetsEasy to make sure that the customer was properly refunded.]]></ContentText>
+                </TemplateLanguage>
+            </Template>
+        </Emailtemplate>
+    </Install>
+</jtlshopplugin>
