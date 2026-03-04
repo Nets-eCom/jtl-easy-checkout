@@ -1,0 +1,1 @@
+{if $message}<div class="alert alert-{if $message.level}{$message.level}{else}info{/if}">{$message.text}</div>{/if}
